@@ -1,0 +1,121 @@
+ body {
+     font-family: 'Playfair Display', serif;
+     background-color: #f9f9f9;
+     padding: 20px;
+     text-align: center;
+
+ }
+
+
+ .header {
+     max-width: 100vw;
+     margin: 0 auto 40px auto;
+     text-align: center;
+     display: block;
+
+ }
+
+ h1 {
+     font-size: 3em;
+     /* Large title */
+     font-weight: 700;
+     margin-bottom: 20px;
+     display: inline-block;
+
+ }
+
+
+
+
+ .add-list>a {
+     font-size: 1.5em;
+     text-decoration: none;
+     color: #000000;
+     font-weight: bold;
+     margin-top: 5px;
+ }
+
+ .fa-plus {
+     color: white;
+     background-color: #ff4d4d;
+     border-radius: 50%;
+     padding: 5px 9px;
+     font-size: 1.2em;
+ }
+
+ /* 4. Card Container */
+ .card-container {
+     text-align: center;
+     /* Allows cards to be centered */
+     padding: 10px;
+ }
+
+ /* 5. Individual Card Styling */
+ .card {
+     background-color: white;
+     width: 250px;
+     height: 300px;
+     border-radius: 10px;
+     padding: 20px;
+     margin: 15px;
+     /* Simple red border/shadow effect */
+     border: 1px solid #ffcccc;
+     box-shadow: 0 4px 10px rgba(255, 0, 0, 0.1);
+     display: inline-block;
+     /* Makes the cards line up horizontally */
+ }
+
+ /* 6. Card Content */
+ .card-header {
+     color: #ff6666;
+     /* Light red for the title */
+     font-size: 1.3em;
+     padding-bottom: 10px;
+     margin-bottom: 15px;
+     border-bottom: 1px solid #eee;
+     /* Thin separator line */
+     text-align: center;
+ }
+
+ .task-item {
+     padding: 8px 0;
+     text-align: center;
+     font-size: 1em;
+     font-family: sans-serif;
+     /* Using a standard font for task text */
+     color: #555;
+ }
+
+ .completed-task {
+     color: #ff4d4d;
+     /* Bright red for completed */
+     text-decoration: line-through;
+     font-family: sans-serif;
+ }
+
+ /* Styling the checkbox in the task list */
+ .task-checkbox {
+     margin-right: 5px;
+ }
+
+ /* Basic Responsiveness: Stack cards if the screen is too narrow */
+ @media (max-width: 800px) {
+     .card {
+         width: 80%;
+         /* Takes up most of the screen width */
+         display: block;
+         /* Stack vertically */
+         margin: 20px auto;
+     }
+
+     .header {
+         text-align: center;
+     }
+
+     .add-list {
+         display: block;
+         margin: 10px auto;
+     }
+ }
+
+ /* Next Webpage */
